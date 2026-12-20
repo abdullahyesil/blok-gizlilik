@@ -1,3 +1,113 @@
 <!DOCTYPE html>
-<html lang="tr"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=gizlilik/"><title>Blok</title></head>
-<body><a href="gizlilik/">Gizlilik Politikası</a> · <a href="kosullar/">Kullanım Koşulları</a> · <a href="hesap-silme/">Hesap Silme</a> · <a href="destek/">Destek</a></body></html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blok — Bloklu parkur oyunu</title>
+<meta name="description" content="Blok: bloklu karakterlerle oynanan 3D parkur oyunu. Zıpla, tuzakları aş, arkadaşlarınla online yarış. Reklamsız, sohbetsiz, güvenli. 13+">
+<meta property="og:title" content="Blok — Bloklu parkur oyunu">
+<meta property="og:description" content="Zıpla, tuzakları aş, arkadaşlarınla online yarış. Yakında iPhone ve Android'de.">
+<meta property="og:image" content="https://blok.vaynovasoft.com/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1033">
+<link rel="icon" href="img/ikon.png">
+<style>
+:root{--bg:#0b1033;--panel:#161d4d;--ink:#f3f6ff;--muted:#a9b4e6;--pink:#ff3fa4;--cyan:#38e8ff;--yellow:#ffd23f;--green:#2fd67b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Baloo 2",ui-rounded,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--cyan)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{display:flex;gap:6px}
+.logo b{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;font-size:24px;color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.35)}
+.logo b:nth-child(1){background:var(--pink)}.logo b:nth-child(2){background:#27b8ff}.logo b:nth-child(3){background:var(--yellow);color:#3a2b00}.logo b:nth-child(4){background:var(--green)}
+nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center;padding:28px 0 56px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.05;margin:0 0 14px}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:1.15rem;color:var(--muted);margin:0 0 22px}
+.soon{display:inline-block;padding:12px 20px;border-radius:14px;background:linear-gradient(#35e08a,#1fb866);color:#05301b;font-weight:800;font-size:1.05rem;box-shadow:0 5px 0 #138a4c}
+.stores{margin-top:14px;color:var(--muted);font-size:.95rem}
+.shot{border-radius:22px;overflow:hidden;border:3px solid #2a3680;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.shot img{display:block;width:100%;height:auto}
+section{padding:40px 0}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin:0 0 22px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--panel);border:2px solid #263070;border-radius:18px;padding:18px 18px 16px}
+.card h3{margin:0 0 6px;font-size:1.2rem}
+.card p{margin:0;color:var(--muted)}
+.ico{font-size:1.8rem;display:block;margin-bottom:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.gallery figure{margin:0}
+.gallery figcaption{margin-top:8px;color:var(--muted);font-size:.95rem;text-align:center}
+.safe{background:linear-gradient(135deg,#12307a,#1a1a5e);border-radius:24px;padding:28px;border:2px solid #2d4fb5}
+.safe ul{margin:0;padding-left:1.2rem;color:var(--ink)}
+.safe li{margin:6px 0}
+footer{padding:36px 0 56px;color:var(--muted);border-top:2px solid #1d2766;margin-top:30px;font-size:.95rem}
+footer a{margin-right:16px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}nav a{margin-left:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="logo" aria-label="Blok"><b>B</b><b>L</b><b>O</b><b>K</b></div>
+  <nav><a href="#ozellikler">Özellikler</a><a href="#ekranlar">Ekranlar</a><a href="#guvenlik">Güvenlik</a><a href="destek/">Destek</a></nav>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <h1>Zıpla, atla, <span>bitişe ilk sen ulaş!</span></h1>
+    <p>Blok, bloklu karakterlerle oynanan 3D parkur oyunu. Tuzakları aş, rekor kır, arkadaşlarınla online odalarda yarış. Karakterini kendin tasarla.</p>
+    <span class="soon">Yakında iPhone ve Android'de</span>
+    <div class="stores">App Store ve Google Play'de yayınlanınca bağlantılar burada olacak.</div>
+  </div>
+  <div class="shot"><img src="img/lav.jpg" alt="Blok'ta lav fabrikası bölümünde parkur" width="1400" height="644"></div>
+</section>
+
+<section id="ozellikler">
+  <h2>Neler var?</h2>
+  <div class="cards">
+    <div class="card"><span class="ico">🏃</span><h3>Parkur bölümleri</h3><p>Her biri farklı temada 10 tek kişilik bölüm: kristal kule, lav fabrikası, bulutlar ve daha fazlası. Yıldız ve elmas topla.</p></div>
+    <div class="card"><span class="ico">🌐</span><h3>Online odalar</h3><p>200 etaplık haritalarda diğer oyuncularla birlikte koş, rekor tablosunda yarış.</p></div>
+    <div class="card"><span class="ico">🎨</span><h3>Karakter atölyesi</h3><p>Saç, yüz, kıyafet ve aksesuarı parça parça seç. Hazır karakterler ve özel karakterler de var.</p></div>
+    <div class="card"><span class="ico">👫</span><h3>Arkadaşlar</h3><p>Arkadaşlık koduyla arkadaş ekle, özel oda kur, aynı parkurda buluş.</p></div>
+  </div>
+</section>
+
+<section id="ekranlar">
+  <h2>Ekran görüntüleri</h2>
+  <div class="gallery">
+    <figure><div class="shot"><img src="img/menu.jpg" alt="Blok ana menü" loading="lazy" width="1400" height="644"></div><figcaption>Ana menü</figcaption></figure>
+    <figure><div class="shot"><img src="img/bolumler.jpg" alt="Bölüm haritası" loading="lazy" width="1400" height="644"></div><figcaption>Bölüm haritası</figcaption></figure>
+    <figure><div class="shot"><img src="img/atolye.jpg" alt="Karakter atölyesi" loading="lazy" width="1400" height="644"></div><figcaption>Karakter atölyesi</figcaption></figure>
+    <figure><div class="shot"><img src="img/gun_batimi.jpg" alt="Gün batımı bölümü" loading="lazy" width="1400" height="644"></div><figcaption>Gün batımında parkur</figcaption></figure>
+    <figure><div class="shot"><img src="img/kule.jpg" alt="Kristal kule bölümü" loading="lazy" width="1400" height="644"></div><figcaption>Kristal kule</figcaption></figure>
+    <figure><div class="shot"><img src="img/market.jpg" alt="Özel karakterler" loading="lazy" width="1400" height="644"></div><figcaption>Özel karakterler</figcaption></figure>
+  </div>
+</section>
+
+<section id="guvenlik">
+  <div class="safe">
+    <h2>Güvenli ve temiz</h2>
+    <ul>
+      <li><b>Serbest sohbet yok:</b> oyuncular yalnızca hazır mesajlar ve ifade hareketleri kullanır.</li>
+      <li><b>Engelle ve şikâyet et:</b> rahatsız eden oyuncuyu oyun içinden engelleyebilir ya da bildirebilirsin.</li>
+      <li><b>Reklam yok, izleme yok:</b> e-posta, telefon numarası ya da gerçek ad istemez.</li>
+      <li><b>Hesap isteğe bağlı:</b> şifre yok; istediğin zaman uygulamadan <a href="hesap-silme/">hesabını silebilirsin</a>.</li>
+      <li>Oyun <b>13 yaş ve üzeri</b> oyuncular içindir.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a href="gizlilik/">Gizlilik Politikası</a><a href="kosullar/">Kullanım Koşulları</a><a href="hesap-silme/">Hesap Silme</a><a href="destek/">Destek</a><a href="mailto:destek@vaynovasoft.com">destek@vaynovasoft.com</a>
+  <div style="margin-top:14px">© 2026 Vaynova Soft. Blok, bu şirketin özgün oyunudur.</div>
+</footer>
+</div>
+</body>
+</html>
