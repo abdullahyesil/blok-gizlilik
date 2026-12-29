@@ -14,7 +14,7 @@ hr{margin:3rem 0;border:0;border-top:2px solid #cfd9ea}
 <body>
 
 <h1>Blok — Gizlilik Politikası</h1>
-<p>Son güncelleme: 24 Aralık 2026. Geliştirici / veri sorumlusu: Vaynova Soft. İletişim: <a href="mailto:destek@vaynovasoft.com">destek@vaynovasoft.com</a></p>
+<p>Son güncelleme: 29 Aralık 2026. Geliştirici / veri sorumlusu: Vaynova Soft. İletişim: <a href="mailto:destek@vaynovasoft.com">destek@vaynovasoft.com</a></p>
 <p><a href="#en">English version below</a></p>
 
 <h2>Kısaca</h2>
@@ -24,7 +24,8 @@ hr{margin:3rem 0;border:0;border-top:2px solid #cfd9ea}
 <ul>
 <li><b>Otomatik takma ad:</b> Online oyunda oyuncuya otomatik bir takma ad verilir (ör. "Zıpzıp Mavi Küp 27").</li>
 <li><b>Kullanıcı adı (isteğe bağlı):</b> Hesap açmak isterseniz seçtiğiniz kullanıcı adı. Sunucu uygunsuz adları reddeder. Gerçek adınızı yazmamanızı öneririz.</li>
-<li><b>Hesap anahtarı:</b> Cihazınızda rastgele üretilen bir anahtar. Sunucuda yalnızca özeti (hash) saklanır. Şifre yoktur.</li>
+<li>Sunucu cihaz giriş anahtarının özetini saklar. Geçiş anahtarı kaydederseniz kimlik bilgisi tanımlayıcısı, rastgele kullanıcı tanımlayıcısı, açık anahtar ve doğrulama sayacı da tutulur. Oyun biyometrik verinizi ve özel anahtarınızı almaz.</li>
+<li>Destek, silme ve anahtar kayıt talepleri sonuçlanana ya da iptal edilene kadar hesapla birlikte tutulur. Talep türü, seçilen konu ve tarih yöneticiye gösterilir.</li>
 <li><b>Arkadaş listesi:</b> Eklediğiniz arkadaşlar ve arkadaşlık kodu.</li>
 <li><b>Oyun verisi:</b> Seçtiğiniz karakter görünümü, parkur bitirme süreleri ve rekor tabloları, hazır mesajlar ve ifade hareketleri.</li>
 <li><b>Şikâyet kayıtları:</b> Bir oyuncuyu şikâyet ettiğinizde şikâyet nedeni ve ilgili oyuncular.</li>
@@ -34,6 +35,8 @@ hr{margin:3rem 0;border:0;border-top:2px solid #cfd9ea}
 </ul>
 <p>Oyun ilerlemeniz (bölümler, eşyalar, ayarlar) yalnızca cihazınızda saklanır; uygulamayı silerseniz gider.</p>
 
+<p>iPhone’da giriş anahtarı cihazın Anahtar Zinciri’nde tutulur. Hesap açma ve cihaz anahtarıyla giriş HTTPS üzerinden gerçekleşir. Oyun içindeki tüm trafik uçtan uca şifreli değildir.</p>
+<p>Varsa uygulama içi ödemeyi Apple işler. Apple’ın doğruladığı işlem numarası ve elmas miktarı, aynı ödemenin iki kez yüklenmemesi için cihazdaki oyun kaydında tutulur. Ödeme kartı bilgileriniz oyuna verilmez.</p>
 <h2>Verileri nasıl kullanırız</h2>
 <p>Verileri yalnızca oyunu çalıştırmak (odalar, rekorlar, arkadaşlar), hile ve kötüye kullanımı önlemek ve şikâyetleri incelemek için kullanırız. Verileri satmayız ve reklam için kullanmayız.</p>
 <p><b>Bildirim hizmeti:</b> Telefon bildirimleri Google'ın Firebase Cloud Messaging (FCM) hizmeti ve Apple Push Notification Service (APNs) üzerinden iletilir. Bildirimi açtığınızda cihazınızın bildirim anahtarı ve bildirimin içeriği bu hizmetlere gönderilir; Google ve Apple bu veriyi yalnızca bildirimi iletmek için, kendi gizlilik politikalarına göre işler. Bildirimleri açmazsanız Firebase hiç başlatılmaz ve Google'a veri gitmez. Firebase'in analitik ve reklam özellikleri kullanılmaz.</p>
@@ -53,8 +56,9 @@ hr{margin:3rem 0;border:0;border-top:2px solid #cfd9ea}
 </ul>
 
 <h2 id="silme">Hesabınızı ve verilerinizi silme</h2>
-<p><b>Uygulama içinde</b> (adım adım: <a href="../hesap-silme/">hesap silme sayfası</a>)<b>:</b> Blok → Online → Profil → <b>Hesabı sil</b> → "Evet, hesabımı sil". Hesabınız, arkadaş bağlantılarınız, rekorlarınız ve bildirim anahtarınız sunucudan kalıcı olarak silinir.</p>
-<p><b>Uygulamaya erişemiyorsanız:</b> <a href="mailto:destek@vaynovasoft.com">destek@vaynovasoft.com</a> adresine kullanıcı adınızla yazın; hesabı sizin için sileriz.</p>
+<p>Talebi 30 gün içinde sonuçlandırırız. Tamamlanma bildirimini göstermek için isimsiz bir doğrulama özeti silmeden sonra 30 gün daha geçerlidir. Süresi dolduğunda ilk kayıtta temizlenir.</p>
+<p>Blok → Online → Profil → <b>Silme talebi</b> → Silme talebi gönder. <a href="../hesap-silme/">Talebi</a> onaylanana kadar iptal edebilirsiniz. Yönetici onayladığında hesabınız, arkadaş bağlantılarınız, rekorlarınız ve bildirim anahtarınız sunucudan kalıcı olarak silinir.</p>
+<p><b>Uygulamaya erişemiyorsanız:</b> <a href="mailto:destek@vaynovasoft.com">destek@vaynovasoft.com</a> adresine kullanıcı adınızla yazın. Sahipliği doğruladıktan sonra talebinizi inceleriz.</p>
 <p>Hesap açmadan oynadıysanız sunucuda size bağlı bir hesap verisi yoktur; cihazdaki veriler uygulamayı silince gider.</p>
 
 <h2>Haklarınız</h2>
@@ -85,7 +89,8 @@ hr{margin:3rem 0;border:0;border-top:2px solid #cfd9ea}
 <ul>
 <li><b>Automatic nickname</b> assigned to you in online play.</li>
 <li><b>Username (optional)</b> if you create an account. The server rejects inappropriate names. Please do not use your real name.</li>
-<li><b>Account key:</b> a random key generated on your device; the server stores only its hash. There is no password.</li>
+<li>We store a hash of the device login key. Optional passkey registration stores a credential ID, random user handle, public key and counter. We do not receive biometrics or private keys.</li>
+<li>Pending support, deletion and registration requests stay with the account until resolved or cancelled. Administrators see the type, selected topic and date.</li>
 <li><b>Friends list</b> and your friend code.</li>
 <li><b>Gameplay data:</b> your character look, course completion times and leaderboards, preset messages and emotes.</li>
 <li><b>Reports</b> you submit about other players (reason and players involved).</li>
@@ -95,6 +100,8 @@ hr{margin:3rem 0;border:0;border-top:2px solid #cfd9ea}
 </ul>
 <p>Your game progress (levels, items, settings) is stored only on your device.</p>
 
+<p>On iPhone, the device login key is kept in Keychain. Account creation and device login use HTTPS. Some gameplay traffic is unencrypted.</p>
+<p>Apple processes any in-app purchases. We store verified transaction IDs and gem amounts in the local game save to prevent duplicate credits. The game does not receive your payment card information.</p>
 <h2>How we use it</h2>
 <p>Only to run the game (rooms, leaderboards, friends), prevent cheating and abuse, and review reports. We do not sell data or use it for advertising, and we do not share it except where legally required or as described below.</p>
 <p><b>Notification service:</b> Push notifications are delivered via Google Firebase Cloud Messaging (FCM) and the Apple Push Notification service (APNs). When you enable notifications, your device's notification token and the notification content are sent to these services, which process them only to deliver notifications, under their own privacy policies. If you do not enable notifications, Firebase is never started and no data is sent to Google. Firebase analytics and advertising features are not used.</p>
@@ -113,8 +120,9 @@ hr{margin:3rem 0;border:0;border-top:2px solid #cfd9ea}
 </ul>
 
 <h2>Deleting your account and data</h2>
-<p><b>In the app</b> (step by step: <a href="../hesap-silme/">account deletion page</a>)<b>:</b> Blok → Online → Profile → <b>Delete account</b> → confirm. Your account, friend links, leaderboard entries and notification token are permanently deleted from the server.</p>
-<p><b>If you cannot access the app:</b> email <a href="mailto:destek@vaynovasoft.com">destek@vaynovasoft.com</a> with your username and we will delete the account for you.</p>
+<p>We process requests within 30 days. A digest with no name allows confirmation for 30 more days after deletion. It is removed at the next save after expiration.</p>
+<p>Blok → Online → Profile → <b>Request deletion</b>. You can cancel the <a href="../hesap-silme/">request</a> before approval. Once approved, your account, friend links, leaderboard entries and notification token are permanently deleted from the server.</p>
+<p><b>If you cannot access the app:</b> email <a href="mailto:destek@vaynovasoft.com">destek@vaynovasoft.com</a> with your username. We review your request after verifying ownership.</p>
 <p>If you played without an account, no account data is linked to you on the server.</p>
 
 <h2>Your rights</h2>
